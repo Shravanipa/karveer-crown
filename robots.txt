@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://karveer-crown-cab-and-taxi-services.onrender.com//sitemap.xml
+Sitemap: https://karveer-crown-cab-and-taxi-services.onrender.com/sitemap.xml
